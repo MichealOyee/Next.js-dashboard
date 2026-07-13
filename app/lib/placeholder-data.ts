@@ -7,6 +7,12 @@ const users = [
     email: 'user@nextmail.com',
     password: '123456',
   },
+  //  {
+  //   id: '410544b2-4001-4271-9855-fec4b6a6442b',
+  //   name: 'Oyee',
+  //   email: 'odunayooyefeso20092@gmail.com',
+  //   password: 'Micheal@2009',
+  // },
 ];
 
 const customers = [
